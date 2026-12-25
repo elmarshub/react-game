@@ -9,10 +9,6 @@ import { Colors } from "./contants/colors";
 import GameOverScreen from "./screens/GameOverScreen";
 import { useFonts } from "expo-font";
 import AppLoading from "expo-app-loading";
-import { createRequire } from 'module';
-
-const require = createRequire(import.meta.url);
-
 export default function App() {
   const [userNumber, setUserNumber] = useState();
   const [gameIsOver, setGameIsOver] = useState(true);
